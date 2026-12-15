@@ -1,0 +1,25 @@
+NATAL INTERATIVO v3 - "Uma estrela, uma promessa"
+
+COMO ABRIR: extraia o ZIP mantendo index.html + pasta assets juntos e abra o index.html.
+(Toque em "Começar": o navegador só libera o som depois de um toque.)
+
+O CARTAO FINAL JA USA assets/cartao-familia.webp (sua imagem de Natal com a familia).
+Para trocar essa imagem, substitua o arquivo mantendo o mesmo nome.
+
+SE QUISER UM VIDEO NO LUGAR DA IMAGEM DO CARTAO:
+1. Coloque o arquivo em assets/ (ex.: assets/familia.mp4 ou assets/familia.jpg)
+2. No index.html, no topo do <script>, edite:
+     const FAMILY = { video: 'assets/familia.mp4', photo: '' };
+3. O video toca no cartao (a musica abaixa) e para no ultimo quadro, que fica como foto.
+
+AJUSTES RAPIDOS:
+- Tempo de cada cena: const DUR no topo do script (em milissegundos).
+- Formato da moldura do video/foto: --media-ratio no CSS (4/5 em pe, 1/1 quadrado, 16/9 deitado).
+- "Passeio de camera" de cada foto em telas em pe: style="--a:..;--b:.." em cada <section>.
+
+MUSICA: "Noite Feliz" (Franz Gruber, 1818 - dominio publico), tocada em caixinha de musica
+com arranjo proprio gerado para este projeto, entao sem direitos autorais de gravacao.
+Para trocar, substitua assets/noite-feliz.mp3 (so use gravacoes que voce tenha direito de usar).
+
+CONTROLES: toque na lateral esquerda = voltar | resto da tela = avancar | segurar = pausar |
+toque no cartao final = chuva de purpurina | setas do teclado e espaco tambem funcionam.
